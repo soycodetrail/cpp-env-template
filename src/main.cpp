@@ -1,5 +1,5 @@
 #include <iostream>
-#include "hello.h"
+#include "../include/hello.h"
 
 int main() {
     std::cout << greet() << std::endl;

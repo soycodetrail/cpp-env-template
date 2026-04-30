@@ -3,6 +3,8 @@
     "C_Cpp.default.cStandard": "c17",
     "C_Cpp.default.cppStandard": "c++17",
     "C_Cpp.default.intelliSenseMode": "macos-clang-arm64",
+    "C_Cpp.default.includePath": ["${workspaceFolder}/include"],
+    "C_Cpp.default.compilerArgs": ["-I${workspaceFolder}/include"],
     "C_Cpp.errorSquiggles": "enabled",
     "[c]": {
         "editor.formatOnSave": true,

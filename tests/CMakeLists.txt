@@ -10,7 +10,6 @@ FetchContent_MakeAvailable(Catch2)
 
 add_executable(tests
     test_hello.cpp
-    ${CMAKE_SOURCE_DIR}/src/hello.cpp
 )
 
 target_include_directories(tests PRIVATE

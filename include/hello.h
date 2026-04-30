@@ -2,4 +2,6 @@
 
 #include <string>
 
-std::string greet();
+inline std::string greet() {
+    return "Hello, world!";
+}
